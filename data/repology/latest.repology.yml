@@ -1,14 +1,27 @@
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: termux
   srcname: jless
   binname: jless
   visiblename: jless
   version: 0.9.0
-  origversion: 0.9.0-3
+  origversion: null
   status: newest
-  summary: A command-line pager for JSON data
-  licenses:
-    - MIT
+  summary: A command-line JSON viewer designed for reading, exploring, and searching through JSON data.
+  maintainers:
+    - termux@github
+- repo: raspbian_testing
+  subrepo: main
+  srcname: rust-jless
+  binnames:
+    - jless
+  visiblename: rust-jless
+  version: 0.9.0
+  origversion: 0.9.0-4
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - ivancarvalho@google.com
+  categories:
+    - utils
 - repo: alpine_3_18
   subrepo: community
   srcname: jless
@@ -279,6 +292,17 @@
   summary: A command-line pager for JSON data
   licenses:
     - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: jless
+  binname: jless
+  visiblename: jless
+  version: 0.9.0
+  origversion: 0.9.0-3
+  status: newest
+  summary: A command-line pager for JSON data
+  licenses:
+    - MIT
 - repo: nix_stable_24_05
   srcname: jless
   visiblename: jless
@@ -447,30 +471,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - textproc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: rust-jless
-  binnames:
-    - jless
-  visiblename: rust-jless
-  version: 0.9.0
-  origversion: 0.9.0-4
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - ivancarvalho@google.com
-  categories:
-    - utils
-- repo: termux
-  srcname: jless
-  binname: jless
-  visiblename: jless
-  version: 0.9.0
-  origversion: null
-  status: newest
-  summary: A command-line JSON viewer designed for reading, exploring, and searching through JSON data.
-  maintainers:
-    - termux@github
 - repo: ubuntu_26_10
   subrepo: stonking/universe
   srcname: rust-jless
