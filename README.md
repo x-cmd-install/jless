@@ -48,12 +48,12 @@ Total: **15,761** lines of code across **33** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last180d | 2026-06-28 | 0 | 0 | 3 | 1 | 2 | 0 |
-| 360d | 2025-12-30 | 0 | 0 | 5 | 1 | 2 | 0 |
-| last720d | 2025-01-04 | 0 | 0 | 8 | 2 | 9 | 0 |
+| 30d | 2026-11-26 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last180d | 2026-06-29 | 0 | 0 | 3 | 1 | 2 | 0 |
+| 360d | 2025-12-31 | 0 | 0 | 5 | 1 | 2 | 0 |
+| last720d | 2025-01-05 | 0 | 0 | 8 | 2 | 9 | 0 |
 
 ## Release assets
 
@@ -62,6 +62,21 @@ Total: **15,761** lines of code across **33** files in the top 5 languages.
 | [jless-v0.9.0-aarch64-apple-darwin.zip](https://github.com/PaulJuliusMartinez/jless/releases/download/v0.9.0/jless-v0.9.0-aarch64-apple-darwin.zip) | 1.1 MiB | `native/darwin/arm64` |
 | [jless-v0.9.0-x86_64-apple-darwin.zip](https://github.com/PaulJuliusMartinez/jless/releases/download/v0.9.0/jless-v0.9.0-x86_64-apple-darwin.zip) | 978.8 KiB | `native/darwin/x64` |
 | [jless-v0.9.0-x86_64-unknown-linux-gnu.zip](https://github.com/PaulJuliusMartinez/jless/releases/download/v0.9.0/jless-v0.9.0-x86_64-unknown-linux-gnu.zip) | 1.1 MiB | `native/linux/x64/glibc` |
+
+## Distribution status
+
+Reported by **42** distros on [repology.org](https://repology.org/project/jless). **40** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.9.0` | ✅ latest |
+| Debian 14 | `0.9.0` | ✅ latest |
+| Arch | `0.9.0` | ✅ latest |
+| Homebrew | `0.9.0` | ✅ latest |
+| Nix unstable | `0.9.0` | ✅ latest |
+| Void | `0.9.0` | ✅ latest |
+| Alpine edge | `0.9.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.9.0` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +87,4 @@ Install metadata for jless lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:58:10Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:36:45Z._
